@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>document.documentElement.classList.add('js');</script>
+    <title>Местные продукты</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header__inner">
+            <a class="logo" href="#top">Местные продукты</a>
+            <nav class="nav">
+                <a href="#benefits">Преимущества</a>
+                <a href="#offers">Предложения</a>
+                <a href="#categories">Категории</a>
+                <a href="#steps">Как это работает</a>
+                <a href="#order">Заказ</a>
+            </nav>
+            <div class="socials" aria-label="Социальные сети">
+                <a href="#" aria-label="Vkontakte"><img src="assets/social-vk.png" alt=""></a>
+                <a href="#" aria-label="Telegram"><img src="assets/social-telegram.png" alt=""></a>
+                <a href="#" aria-label="Instagram"><img src="assets/social-instagram.png" alt=""></a>
+            </div>
+            <button class="burger" type="button" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-menu" aria-hidden="true">
+        <div class="mobile-menu__shade"></div>
+        <aside class="mobile-menu__panel">
+            <div class="mobile-menu__top">
+                <span>Навигация</span>
+                <button class="mobile-menu__close" type="button" aria-label="Закрыть меню">
+                    <img src="assets/menu-close.png" alt="">
+                </button>
+            </div>
+            <a class="mobile-menu__link mobile-menu__link--active" href="#benefits">
+                <span class="mobile-menu__icon"><img src="assets/menu-benefits.png" alt=""></span>
+                <span>Преимущества</span>
+            </a>
+            <a class="mobile-menu__link" href="#offers">
+                <span class="mobile-menu__icon"><img src="assets/menu-offers.png" alt=""></span>
+                <span>Предложения</span>
+            </a>
+            <a class="mobile-menu__link" href="#categories">
+                <span class="mobile-menu__icon"><img src="assets/menu-categories.png" alt=""></span>
+                <span>Категории</span>
+            </a>
+            <a class="mobile-menu__link" href="#steps">
+                <span class="mobile-menu__icon"><img src="assets/menu-work.png" alt=""></span>
+                <span>Как это работает</span>
+            </a>
+            <a class="mobile-menu__link" href="#order">
+                <span class="mobile-menu__icon"><img src="assets/menu-order.png" alt=""></span>
+                <span>Заказ</span>
+            </a>
+        </aside>
+    </div>
+
+    <main id="top">
+        <section class="hero">
+            <div class="hero__box">
+                <div class="hero__text">
+                    <h1>Местные продукты</h1>
+                    <p>Свежие продукты от фермеров вашего региона — с доставкой на дом!</p>
+                </div>
+                <img class="hero__image" src="assets/hero-app.jpg" alt="Экран приложения Местные продукты">
+                <a class="button hero__button" href="#order">Скачать</a>
+            </div>
+        </section>
+
+        <section class="section benefits" id="benefits">
+            <h2>Преимущества<br>использования приложения</h2>
+            <div class="benefits__grid">
+                <div class="benefit-card benefit-card--mascot">
+                    <span class="benefit-card__mascot">
+                        <img src="assets/mascot.png" alt="Маскот приложения">
+                    </span>
+                </div>
+                <article class="benefit-card benefit-card--image benefit-card--delivery">
+                    <h3>Доставка прямо до дома</h3>
+                    <img src="assets/delivery.jpg" alt="Коробка с фермерскими овощами">
+                </article>
+                <article class="benefit-card benefit-card--image benefit-card--fresh">
+                    <h3>Только свежие продукты</h3>
+                    <img src="assets/fresh.jpg" alt="Свежие овощи и фрукты">
+                </article>
+                <article class="benefit-card benefit-card--image benefit-card--discount">
+                    <h3>Огромные скидки</h3>
+                    <img src="assets/discount.jpg" alt="Пакет и телефон с корзиной покупок">
+                </article>
+            </div>
+        </section>
+
+        <section class="section offers" id="offers">
+            <h2>Уникальные предложения</h2>
+            <div class="offers__grid">
+                <article class="offer-card offer-card--excursions">
+                    <h3>Экскурсии от наших фермеров для семей</h3>
+                    <img src="assets/offer-excursions.jpg" alt="Экскурсии от фермеров">
+                </article>
+                <article class="offer-card offer-card--products">
+                    <h3>Групповые закупки для экономии времени</h3>
+                    <img src="assets/offer-products.jpg" alt="Групповые закупки продуктов">
+                    <strong>Вместе дешевле!</strong>
+                </article>
+            </div>
+        </section>
+
+        <section class="section categories" id="categories">
+            <h2>Различные категории товаров</h2>
+            <div class="categories__grid">
+                <a class="category category--wide category--vegetables" href="#">
+                    <img src="assets/cat-vegetables.jpg" alt="Овощи">
+                    <span>Овощи</span>
+                </a>
+                <a class="category category--meat" href="#">
+                    <img src="assets/cat-meat.jpg" alt="Мясо">
+                    <span>Мясо</span>
+                </a>
+                <a class="category category--poultry" href="#">
+                    <img src="assets/cat-poultry.jpg" alt="Птица">
+                    <span>Птица</span>
+                </a>
+                <a class="category category--cheese" href="#">
+                    <img src="assets/cat-cheese.jpg" alt="Сыр">
+                    <span>Сыр</span>
+                </a>
+                <a class="category category--dairy" href="#">
+                    <img src="assets/cat-dairy.jpg" alt="Молочное">
+                    <span>Молочное</span>
+                </a>
+                <a class="category category--wide category--greens" href="#">
+                    <img src="assets/cat-greens.jpg" alt="Зелень">
+                    <span>Зелень</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="section steps" id="steps">
+            <h2>Как это работает?</h2>
+            <picture class="steps__picture">
+                <source media="(min-width: 1600px)" srcset="assets/how-1920.jpg">
+                <source media="(min-width: 1200px)" srcset="assets/how-1440.jpg">
+                <source media="(min-width: 1024px)" srcset="assets/how-1024.jpg">
+                <source media="(min-width: 768px)" srcset="assets/how-768.jpg">
+                <img class="steps__image" src="assets/how-390.jpg" alt="Схема оформления заказа в приложении">
+            </picture>
+        </section>
+
+        <section class="section order" id="order">
+            <div class="order__box">
+                <h2>Начните заказывать!</h2>
+                <p>Получите скидку 20% на первый заказ в приложении</p>
+                <div class="order__buttons">
+                    <a class="button" href="#">App store</a>
+                    <a class="button" href="#">Google play</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__inner">
+            <p class="footer__contacts"><span>Телефон: +7 967 999 99 99</span><span>почта: Hi@gmail.ru</span></p>
+            <nav class="footer__nav">
+                <a href="#benefits">Преимущества</a>
+                <a href="#offers">Предложения</a>
+                <a href="#categories">Категории</a>
+                <a href="#steps">Как это работает</a>
+                <a href="#order">Заказ</a>
+            </nav>
+            <div class="footer__socials socials">
+                <a href="#" aria-label="Vkontakte"><img src="assets/footer-vk.png" alt=""></a>
+                <a href="#" aria-label="Telegram"><img src="assets/footer-telegram.png" alt=""></a>
+                <a href="#" aria-label="Instagram"><img src="assets/footer-instagram.png" alt=""></a>
+            </div>
+            <div class="footer__bottom">
+                <span>© 2026 Все права защищены</span>
+                <a href="#">Политика обработки персональных данных</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
